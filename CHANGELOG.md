@@ -1,3 +1,9 @@
+## 0.7.0
+
+* Add Swift Package Manager support for iOS (CocoaPods remains supported).
+* Remove the Objective-C wrapper; the iOS plugin is now pure Swift.
+* Raise minimum iOS version to 13.0.
+
 ## 0.6.0
 
 * BREAKING CHANGE: Android and iOS now have the same behavior for saving the fixed file. Both overwrite the existing one by default.
